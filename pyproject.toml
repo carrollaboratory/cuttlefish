@@ -1,0 +1,14 @@
+[project]
+name = "cuttlefish"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=61.0", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+cuttle = "cuttlefish:exec"

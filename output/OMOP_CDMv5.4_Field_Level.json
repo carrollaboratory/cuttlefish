@@ -3042,5 +3042,1965 @@
       "intPartitionOptions": null,
       "rowCount": "integer"
     }
+  ],
+  "relationships": [
+    {
+      "name": "Gender",
+      "from": {
+        "table": "person",
+        "column": "gender_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Race",
+      "from": {
+        "table": "person",
+        "column": "race_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Ethnicity",
+      "from": {
+        "table": "person",
+        "column": "ethnicity_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "person",
+        "column": "location_id"
+      },
+      "to": {
+        "table": "LOCATION",
+        "column": "LOCATION_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "person",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "person",
+        "column": "care_site_id"
+      },
+      "to": {
+        "table": "CARE_SITE",
+        "column": "CARE_SITE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "person",
+        "column": "gender_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "person",
+        "column": "race_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "person",
+        "column": "ethnicity_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation_period",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "observation_period",
+        "column": "period_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Visit",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "visit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "visit_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "care_site_id"
+      },
+      "to": {
+        "table": "CARE_SITE",
+        "column": "CARE_SITE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "visit_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Visit",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "admitted_from_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Visit",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "discharged_to_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_occurrence",
+        "column": "preceding_visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Visit",
+      "from": {
+        "table": "visit_detail",
+        "column": "visit_detail_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "visit_detail",
+        "column": "visit_detail_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "care_site_id"
+      },
+      "to": {
+        "table": "CARE_SITE",
+        "column": "CARE_SITE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "visit_detail_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Visit",
+      "from": {
+        "table": "visit_detail",
+        "column": "admitted_from_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Visit",
+      "from": {
+        "table": "visit_detail",
+        "column": "discharged_to_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "preceding_visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "parent_visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "visit_detail",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Condition",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "condition_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "condition_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Condition Status",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "condition_status_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "condition_occurrence",
+        "column": "condition_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_exposure",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Drug",
+      "from": {
+        "table": "drug_exposure",
+        "column": "drug_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "drug_exposure",
+        "column": "drug_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Route",
+      "from": {
+        "table": "drug_exposure",
+        "column": "route_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_exposure",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_exposure",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_exposure",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_exposure",
+        "column": "drug_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Procedure",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "procedure_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "procedure_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "modifier_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "procedure_occurrence",
+        "column": "procedure_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "device_exposure",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Device",
+      "from": {
+        "table": "device_exposure",
+        "column": "device_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "device_exposure",
+        "column": "device_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "device_exposure",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "device_exposure",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "device_exposure",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "device_exposure",
+        "column": "device_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Unit",
+      "from": {
+        "table": "device_exposure",
+        "column": "unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "device_exposure",
+        "column": "unit_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Measurement",
+      "from": {
+        "table": "measurement",
+        "column": "measurement_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "measurement",
+        "column": "measurement_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "operator_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "value_as_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Unit",
+      "from": {
+        "table": "measurement",
+        "column": "unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "measurement_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "unit_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "measurement",
+        "column": "meas_event_field_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "observation_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "observation",
+        "column": "observation_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "value_as_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "qualifier_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Unit",
+      "from": {
+        "table": "observation",
+        "column": "unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "observation_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "observation",
+        "column": "obs_event_field_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "death",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "death",
+        "column": "death_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "death",
+        "column": "cause_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "death",
+        "column": "cause_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "note",
+        "column": "note_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "note_class_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "encoding_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "language_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "provider_id"
+      },
+      "to": {
+        "table": "PROVIDER",
+        "column": "PROVIDER_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "visit_occurrence_id"
+      },
+      "to": {
+        "table": "VISIT_OCCURRENCE",
+        "column": "VISIT_OCCURRENCE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "visit_detail_id"
+      },
+      "to": {
+        "table": "VISIT_DETAIL",
+        "column": "VISIT_DETAIL_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note",
+        "column": "note_event_field_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note_nlp",
+        "column": "note_id"
+      },
+      "to": {
+        "table": "NOTE",
+        "column": "NOTE_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note_nlp",
+        "column": "section_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note_nlp",
+        "column": "note_nlp_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "note_nlp",
+        "column": "note_nlp_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "specimen",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "specimen",
+        "column": "specimen_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "specimen",
+        "column": "specimen_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "specimen",
+        "column": "unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "specimen",
+        "column": "anatomic_site_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "specimen",
+        "column": "disease_status_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "fact_relationship",
+        "column": "domain_concept_id_1"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "fact_relationship",
+        "column": "domain_concept_id_2"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "fact_relationship",
+        "column": "relationship_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "location",
+        "column": "country_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "care_site",
+        "column": "place_of_service_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "care_site",
+        "column": "location_id"
+      },
+      "to": {
+        "table": "LOCATION",
+        "column": "LOCATION_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "provider",
+        "column": "specialty_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "provider",
+        "column": "care_site_id"
+      },
+      "to": {
+        "table": "CARE_SITE",
+        "column": "CARE_SITE_ID"
+      }
+    },
+    {
+      "name": "Gender",
+      "from": {
+        "table": "provider",
+        "column": "gender_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "provider",
+        "column": "specialty_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "provider",
+        "column": "gender_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "payer_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "payer_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "plan_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "plan_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "sponsor_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "sponsor_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "stop_reason_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "payer_plan_period",
+        "column": "stop_reason_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cost",
+        "column": "cost_domain_id"
+      },
+      "to": {
+        "table": "DOMAIN",
+        "column": "DOMAIN_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cost",
+        "column": "cost_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cost",
+        "column": "currency_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cost",
+        "column": "revenue_code_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cost",
+        "column": "drg_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_era",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Drug",
+      "from": {
+        "table": "drug_era",
+        "column": "drug_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "dose_era",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Drug",
+      "from": {
+        "table": "dose_era",
+        "column": "drug_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Unit",
+      "from": {
+        "table": "dose_era",
+        "column": "unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "condition_era",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Condition",
+      "from": {
+        "table": "condition_era",
+        "column": "condition_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "episode",
+        "column": "person_id"
+      },
+      "to": {
+        "table": "PERSON",
+        "column": "PERSON_ID"
+      }
+    },
+    {
+      "name": "Episode",
+      "from": {
+        "table": "episode",
+        "column": "episode_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "episode",
+        "column": "episode_parent_id"
+      },
+      "to": {
+        "table": "EPISODE",
+        "column": "EPISODE_ID"
+      }
+    },
+    {
+      "name": "Procedure, Regimen",
+      "from": {
+        "table": "episode",
+        "column": "episode_object_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "Type Concept",
+      "from": {
+        "table": "episode",
+        "column": "episode_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "episode",
+        "column": "episode_source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "episode_event",
+        "column": "episode_id"
+      },
+      "to": {
+        "table": "EPISODE",
+        "column": "EPISODE_ID"
+      }
+    },
+    {
+      "name": "Metadata",
+      "from": {
+        "table": "episode_event",
+        "column": "episode_event_field_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "metadata",
+        "column": "metadata_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "metadata",
+        "column": "metadata_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "metadata",
+        "column": "value_as_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cdm_source",
+        "column": "cdm_version_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept",
+        "column": "domain_id"
+      },
+      "to": {
+        "table": "DOMAIN",
+        "column": "DOMAIN_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept",
+        "column": "vocabulary_id"
+      },
+      "to": {
+        "table": "VOCABULARY",
+        "column": "VOCABULARY_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept",
+        "column": "concept_class_id"
+      },
+      "to": {
+        "table": "CONCEPT_CLASS",
+        "column": "CONCEPT_CLASS_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "vocabulary",
+        "column": "vocabulary_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "domain",
+        "column": "domain_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_class",
+        "column": "concept_class_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_relationship",
+        "column": "concept_id_1"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_relationship",
+        "column": "concept_id_2"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_relationship",
+        "column": "relationship_id"
+      },
+      "to": {
+        "table": "RELATIONSHIP",
+        "column": "RELATIONSHIP_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "relationship",
+        "column": "relationship_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_synonym",
+        "column": "concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_synonym",
+        "column": "language_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_ancestor",
+        "column": "ancestor_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "concept_ancestor",
+        "column": "descendant_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "source_to_concept_map",
+        "column": "source_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "source_to_concept_map",
+        "column": "target_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "source_to_concept_map",
+        "column": "target_vocabulary_id"
+      },
+      "to": {
+        "table": "VOCABULARY",
+        "column": "VOCABULARY_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_strength",
+        "column": "drug_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_strength",
+        "column": "ingredient_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_strength",
+        "column": "amount_unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_strength",
+        "column": "numerator_unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "drug_strength",
+        "column": "denominator_unit_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cohort_definition",
+        "column": "definition_type_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    },
+    {
+      "name": "NA",
+      "from": {
+        "table": "cohort_definition",
+        "column": "subject_concept_id"
+      },
+      "to": {
+        "table": "CONCEPT",
+        "column": "CONCEPT_ID"
+      }
+    }
   ]
 }

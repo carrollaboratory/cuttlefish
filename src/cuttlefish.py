@@ -8,14 +8,15 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 
-def transform_is_required(value: str):
+def parse_yes_no(value: str) -> bool | None:
+    """Convert an yes/no value to True, False, or None."""
     normalized_val = value.strip().lower()
     if normalized_val in {"yes", "true"}:
         return True
-    elif normalized_val in {"no", "false"}:
+    if normalized_val in {"no", "false"}:
         return False
-    elif normalized_val == "":
-        return ""
+    if normalized_val == "":
+        return None
 
 
 def transform_column(row: dict):
@@ -24,13 +25,28 @@ def transform_column(row: dict):
         "name": row["cdmFieldName"],
         "dataType": row["cdmDatatype"],
         "array_of": False,  # Assuming false for now
-        "required": transform_is_required(row["isRequired"]),
+        "required": parse_yes_no(row["isRequired"]),
+    }
+
+
+def transform_relationship(row: dict):
+    """Transform OMOP foreign key row into a TDR relationship."""
+    return {
+        "name": row["fkDomain"],
+        "from": {"table": row["cdmTableName"], "column": row["cdmFieldName"]},
+        "to": {"table": row["fkTableName"], "column": row["fkFieldName"]},
     }
 
 
 def transform(source: Path, output: Path):
+    """Ingests OMOP schema and saves to TDR schema.
+    Accepts args:
+        source: The filepath to the source OMOP csv files.
+        output: Location of where to save the output TDR schema files.
+    """
     columns_by_table = defaultdict(list)
     primary_keys = defaultdict(list)
+    relationships = []
 
     with open(source, newline="", encoding="utf-8") as omop_file:
         reader = csv.DictReader(omop_file)
@@ -40,6 +56,8 @@ def transform(source: Path, output: Path):
 
             if row["isPrimaryKey"].strip().lower() in {"yes", "true"}:
                 primary_keys[table_name].append(row["cdmFieldName"])
+            if parse_yes_no(row["isForeignKey"]):
+                relationships.append(transform_relationship(row))
 
     schema = {
         "id": "string",
@@ -60,6 +78,7 @@ def transform(source: Path, output: Path):
             }
             for table_name, columns in columns_by_table.items()
         ],
+        "relationships": relationships,
     }
 
     with open(output, "w", encoding="utf-8") as result:
